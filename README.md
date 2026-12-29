@@ -22,7 +22,7 @@ También: Splunk · Wireshark · Burp Suite
 |---|---|---|
 | **web-scraper** | Herramienta de reconocimiento pasivo y auditoría de seguridad web. Permite inspeccionar aplicaciones para mapear su superficie de ataque inicial mediante el análisis de cabeceras HTTP defensivas. | Python |
 | **GymSaaS** | Plataforma de gestión para el control de inventarios, accesos y salidas de un gimnasio, integrando un módulo de coach virtual. | JavaScript · Python |
-| **Hotel Aldea del Bazar** | Página web diseñada para aumentar la visibilidad online del hotel y exhibir su oferta de servicios de manera moderna. | Next.js · Express.js · CSS · HTML |
+| **Live by Pass** | Proyecto opensource para transmitir en simultaneo y poder ahorrar consumo de memoria. | Rust ·  ·  ·  |
 
 ---
 
